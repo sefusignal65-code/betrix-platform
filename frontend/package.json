@@ -74,7 +74,7 @@
     "prettier": "^3.6.2",
     "rimraf": "^6.0.1",
     "rollup-plugin-visualizer": "^5.9.2",
-    "terser": "^5.22.0",
+    "terser": "^5.44.1",
     "typescript": "^5.0.4",
     "vite": "^5.4.21",
     "vitest": "^1.6.1"
